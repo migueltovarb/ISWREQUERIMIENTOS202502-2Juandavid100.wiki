@@ -1,1 +1,0 @@
-Bienvenidos al sistema de inscripcion de cursos universitarios de Nariño.
