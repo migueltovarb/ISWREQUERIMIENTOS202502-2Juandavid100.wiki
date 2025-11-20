@@ -1,4 +1,4 @@
-Bienvenido al sistemas de inscripción de cursos Unvirsitarios.
+Bienvenido al sistemas de inscripción de cursos Universitarios.
 
 <img width="412" height="436" alt="Captura de pantalla 2025-11-19 192457" src="https://github.com/user-attachments/assets/6ad1d646-5e62-4361-a325-456b9d61fd0e" />
 
