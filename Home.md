@@ -5,7 +5,7 @@ Bienvenido al sistemas de inscripción de cursos Universitarios.
 
 ¡Inscribete y cumple tus sueños!
 
-## Objetivo general:
+Objetivo general:
 Digitalizar y automatizar la gestión académica institucional mediante una plataforma centralizada que permita:
 
 Optimizar los procesos de inscripción, evaluación y seguimiento académico
@@ -16,13 +16,13 @@ Mejorar la experiencia de estudiantes, profesores y administradores
 Establecer estándares de calidad y eficiencia en todos los procesos educativos
 Funcionalidades principales
 
-## Gestion de ususarios.
+Gestion de ususarios.
 * Registro y autenticación de usuarios institucionales
 * Administración de roles y permisos (Estudiantes, Profesores, Administradores)
 * Gestión de perfiles académicos y información personal
 * Control de acceso y seguridad del sistema
 
-## Gestion Academica.
+Gestion Academica.
 
 * Creación y administración de programas educativos.
 * Configuración de planes de estudio y mallas curriculares
